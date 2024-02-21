@@ -23,7 +23,7 @@ All towns will be revamped to represent locations in the Netherlands
 | Mt Chimney | Pyramide van Austerlitz | - | - |
 | Safari Zone | Efteling / Safari Park Beekse Bergen | - | - |
 | Battle Frontier | Efteling / Twente | - | - |
-| Petalburg woods | Weerribben / Sneek Lakes | - | - |
+| Petalburg woods | Alde Faenen/Weerribben / Sneek Lakes | - | - |
 | Rusturf Tunnel | Noordoostpolder | - | - |
 | Abandoned Ship | De Vliegende Hollander | - | - |
 | New Mauville | Zaanse Schans | - | - |
