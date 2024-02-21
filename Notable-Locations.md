@@ -18,3 +18,22 @@ All towns will be revamped to represent locations in the Netherlands
 | Sootopolis City | Middelburg | Den Bosch, Den Haag | 8th Gym |
 | Pacifidlog Town | Den Bosch | Rotterdam, Eindhoven, Middelburg | - |
 | Ever Grande City | Den Haag | Middelburg, Alkmaar | Pokémon League |
+|---|---|---|---|
+| Granite Cave | Duinen van Texel | - | - |
+| Mt Chimney | Pyramide van Austerlitz | - | - |
+| Safari Zone | Efteling / Safari Park Beekse Bergen | - | - |
+| Battle Frontier | Efteling / Twente | - | - |
+| Petalburg woods | Weerribben / Sneek Lakes | - | - |
+| Rusturf Tunnel | Noordoostpolder | - | - |
+| Abandoned Ship | De Vliegende Hollander | - | - |
+| New Mauville | Zaanse Schans | - | - |
+| Meteor Falls | Veluwe | - | - |
+| Mt Pyre | St Pietersberg / Vaalserberg | - | - |
+| Shoal Cave | Wim Hof Training Center | - | - |
+| Victory Road | Keukenhof | - | - |
+| Mirage Island | Waddeneilanden | - | - |
+| Cave of Origin | Delta Werken | - | - |
+| Fiery Path | Utrechtse Heuvelrug | - | - |
+| Jagged Pass | Het Gooi | - | - |
+| Desert | Veluwe | - | - |
+| Sky Pillar | International Criminal Court/Peace Palace | - | - |
